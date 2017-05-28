@@ -14,7 +14,8 @@ Acceder a recursos del repositorio:
 [Video](https://www.youtube.com/watch?v=r93BTEN3Bjw)
 
 ![Hola](/damianquijano/RepoGitHub/blob/master/Carpeta2/perfildamian.jpg)
-
-
+![Hola](/damianquijano/RepoGitHub/blob/master/Carpeta2/perfildamian.jpg)
+![GitHub Logo](/images/logo.png)
+![Hola](/Carpeta2/perfildamian.jpg)
 
 
