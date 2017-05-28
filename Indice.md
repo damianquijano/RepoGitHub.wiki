@@ -13,4 +13,3 @@ Acceder a recursos del repositorio:
 [Google](https://google.com)  
 [Video](https://www.youtube.com/watch?v=r93BTEN3Bjw)
 
-[/damianquijano/RepoGitHub/blob/master/Carpeta2/perfildamian.jpg]
