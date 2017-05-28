@@ -1,4 +1,4 @@
-1. Uno [[J. R. R. Tolkien]]
+1. Uno [Inicio]]
 2. Dos
 3. Tres
 
