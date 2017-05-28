@@ -13,4 +13,4 @@ Acceder a recursos del repositorio:
 [Imagen de perfil](/damianquijano/RepoGitHub/blob/master/Carpeta2/perfildamian.jpg)  
 
 [Google](https://google.com)  
-[Google](http://www.google.com){target="_blank"}
+[Google](http://www.google.com?target=_blank}
