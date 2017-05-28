@@ -16,5 +16,5 @@ Acceder a recursos del repositorio:
 
 [[link-text|http://example.com/pdfs/gollum.pdf| target="_blank"]]
 [Ejemplo](<a href="http://example.com/" target="_blank">Hello, world!</a>)
-
+<a href="http://example.com/" target="_blank">Hello, world!</a>
 
