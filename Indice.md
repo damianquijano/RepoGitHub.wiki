@@ -14,4 +14,4 @@ Acceder a recursos del repositorio:
 
 [Google](https://google.com)[target="_blank"]  
 
-<a href="http://example.com" target="_blank">http://example.com</a>
+<a href="example.com" target="_blank">http://example.com</a>
