@@ -13,4 +13,3 @@ Acceder a recursos del repositorio:
 [Google](https://google.com)  
 [Video](https://www.youtube.com/watch?v=r93BTEN3Bjw)
 
-`<a href="https://www.w3schools.com" target="_blank">Visit W3Schools</a>`
