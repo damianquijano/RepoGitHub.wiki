@@ -13,5 +13,5 @@ Acceder a recursos del repositorio:
 [Imagen de perfil](/damianquijano/RepoGitHub/blob/master/Carpeta2/perfildamian.jpg)  
 
 [Google](https://google.com)  
-[Google](http://www.google.com?target="_blank")
-[Goolge](http://www.google.com){:target="_blank"}
+
+[JP Markdown](https://wordpress.org/plugins/jetpack-markdown){.target-blank .rel-nofollow}  
