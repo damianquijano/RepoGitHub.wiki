@@ -14,3 +14,4 @@ Acceder a recursos del repositorio:
 
 [Google](https://google.com)  
 [Google](http://www.google.com?target="_blank")
+[Goolge](http://www.google.com){:target="_blank"}
