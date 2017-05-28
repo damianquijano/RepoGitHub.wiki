@@ -12,4 +12,4 @@ Acceder a recursos del repositorio:
 [Carpeta 2](/damianquijano/RepoGitHub/blob/master/Carpeta2/)  
 [Imagen de perfil](/damianquijano/RepoGitHub/blob/master/Carpeta2/perfildamian.jpg)  
 
-[Ir a Google](http://www.google.com {:target="_blank"})
+[Google](https://google.com" target="_blank)
