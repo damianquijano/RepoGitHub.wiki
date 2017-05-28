@@ -14,4 +14,4 @@ Acceder a recursos del repositorio:
 
 [Google](https://google.com)  
 
-[JP Markdown](https://wordpress.org/plugins/jetpack-markdown){.target-blank .rel-nofollow}  
+[[link-text|http://example.com/pdfs/gollum.pdf]]
