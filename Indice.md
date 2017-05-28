@@ -12,6 +12,6 @@ Acceder a recursos del repositorio:
 [Carpeta 2](/damianquijano/RepoGitHub/blob/master/Carpeta2/)  
 [Imagen de perfil](/damianquijano/RepoGitHub/blob/master/Carpeta2/perfildamian.jpg)  
 
-[Google](https://google.com)  
+[Google](https://google.com)[newtab]  
 
 [[link-text|http://example.com/pdfs/gollum.pdf| target="_blank"]]
