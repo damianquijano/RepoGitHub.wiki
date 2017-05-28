@@ -7,5 +7,5 @@ Este es el Índice de la Wiki.
 
 
 Acceder a recursos del repositorio:  
-[[Carpeta2]]    
+[[Carpeta2/]]    
 [[Carpeta2/perfildamian.jpg]]    
