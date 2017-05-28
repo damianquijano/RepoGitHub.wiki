@@ -14,4 +14,4 @@ Acceder a recursos del repositorio:
 
 [Google](https://google.com)  
 
-[[link-text|http://example.com/pdfs/gollum.pdf]]
+[[link-text|http://example.com/pdfs/gollum.pdf| target="_blank"]]
