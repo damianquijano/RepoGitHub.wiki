@@ -14,7 +14,4 @@ Acceder a recursos del repositorio:
 
 [Google](https://google.com)[target="_blank"]  
 
-[[link-text|http://example.com/pdfs/gollum.pdf| target="_blank"]]
-[Ejemplo](<a href="http://example.com/" target="_blank">Hello, world!</a>)  
-<a href="https://google.com" target="_blank">Hello, world!</a>  
-[My Github](https://github.com/cmatskas" target="_blank)  
+<a href="http://example.com" target="_blank">http://example.com</a>
