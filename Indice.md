@@ -6,6 +6,6 @@ Este es el Índice de la Wiki.
 [[Tercera Hoja|Tercera-Hoja]]  
 
 
-Acceder a recursos del repositorio:
-[[/Carpeta2]]  
-[[/Carpeta2/perfildamian.jpg]]  
+Acceder a recursos del repositorio:  
+[[/Carpeta2]]    
+[[/Carpeta2/perfildamian.jpg]]    
