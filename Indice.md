@@ -12,4 +12,4 @@ Acceder a recursos del repositorio:
 [Carpeta 2](/damianquijano/RepoGitHub/blob/master/Carpeta2/)  
 [Imagen de perfil](/damianquijano/RepoGitHub/blob/master/Carpeta2/perfildamian.jpg)  
 
-[[Ejemplo Gollumt|http://example.com/pdfs/gollum.pdf]]
+[[Ejemplo Gollumt|http://www.google.com]]
