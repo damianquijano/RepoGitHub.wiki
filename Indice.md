@@ -13,7 +13,10 @@ Acceder a recursos del repositorio:
 [Google](https://google.com)  
 [Video](https://www.youtube.com/watch?v=r93BTEN3Bjw)
 
-![Hola](/damianquijano/RepoGitHub/blob/master/Carpeta2/perfildamian.jpg)  
-![Hola](/Carpeta2/perfildamian.jpg)  
-
+![Perfil](/damianquijano/RepoGitHub/blob/master/Carpeta2/perfildamian.jpg)  
+ 
+| Command | Description |
+| --- | --- |
+| `git status` | List all *new or modified* files |
+| `git diff` | Show file differences that **haven't been** staged |
 
