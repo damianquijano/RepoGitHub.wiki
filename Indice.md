@@ -12,5 +12,5 @@ Acceder a recursos del repositorio:
 [Carpeta 2](/damianquijano/RepoGitHub/blob/master/Carpeta2/)  
 [Imagen de perfil](/damianquijano/RepoGitHub/blob/master/Carpeta2/perfildamian.jpg)  
 
-[Google](https://google.com)
-[Example]( down vote accepted There is no such feature in markdown, however you can always use HTML inside markdown:  <a href="http://example.com/" target="_blank">example</a>)
+[Google](https://google.com)  
+[Example]( <a href="http://example.com/" target="_blank">example</a>) 
