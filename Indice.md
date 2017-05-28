@@ -8,5 +8,6 @@ Este es el Índice de la Wiki.
 
 Acceder a recursos del repositorio:  
 [[Carpeta2//]]    
-[[//Carpeta2//perfildamian.jpg]]    
+[[//Carpeta2//perfildamian.jpg]]   
+ [Hola](/damianquijano/RepoGitHub/blob/master/Carpeta2/)
 [Hola](/damianquijano/RepoGitHub/blob/master/Carpeta2/perfildamian.jpg)
